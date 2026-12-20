@@ -1,0 +1,11 @@
+# Build output
+ttrms
+test
+a.out
+*.o
+*.out
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
